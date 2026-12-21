@@ -2,8 +2,8 @@
   var STORAGE_KEY = "site-lang";
   var copy = {
     pt: {
-      title: "Caio Elias — Portfólio",
-      description: "Portfólio de Caio Elias. Foco anterior em redes e Data Center; do final de 2026 em diante, foco 100% em IA.",
+      title: "Caio EES — Portfólio",
+      description: "Portfólio de Caio EES. Foco anterior em redes e Data Center; do final de 2026 em diante, foco 100% em IA.",
       skip: "Ir para o conteúdo",
       navLabel: "Seções",
       navAbout: "Sobre mim",
@@ -16,7 +16,7 @@
       heroRole: "Engenheiro de Pré-vendas",
       heroLead: "Eu era focado em redes e Data Center. Do final de 2026 em diante, meu foco é 100% em IA.",
       aboutTitle: "Sobre mim",
-      aboutBody: "Sou engenheiro de pré-vendas. Eu era focado em redes e Data Center, com Cisco, Meraki, Arista e Nutanix. Do final de 2026 em diante, meu foco é 100% em IA, construindo agentes e automações.",
+      aboutBody: "Sou engenheiro de pré-vendas. Eu era focado em redes e Data Center, com Cisco, Meraki, Arista e Nutanix. Do final de 2026 em diante, meu foco é 100% em IA.",
       projectsTitle: "Projetos",
       projectsNote: "Espaços reservados para você preencher. Nenhum projeto foi inventado.",
       projectTitle: "Título do projeto",
@@ -30,14 +30,17 @@
       certIssuer: "Emissor",
       certLink: "Link da certificação",
       contactTitle: "Contato",
-      contactNote: "Somente GitHub e LinkedIn. Substitua os endereços reservados pelos seus links.",
+      contactNote: "GitHub, LinkedIn, X e outros links. Substitua os endereços reservados pelos seus.",
       githubLabel: "GitHub",
       linkedinLabel: "LinkedIn",
-      footer: "Caio Elias"
+      xLabel: "X",
+      otherLabel: "Outro",
+      otherUrl: "https://exemplo.com/seu-link",
+      footer: "Caio EES"
     },
     en: {
-      title: "Caio Elias — Portfolio",
-      description: "Portfolio of Caio Elias. Previously focused on networks and Data Center; from the end of 2026 onward, 100% focused on AI.",
+      title: "Caio EES — Portfolio",
+      description: "Portfolio of Caio EES. Previously focused on networks and Data Center; from the end of 2026 onward, 100% focused on AI.",
       skip: "Skip to content",
       navLabel: "Sections",
       navAbout: "About me",
@@ -50,7 +53,7 @@
       heroRole: "Pre-sales Engineer",
       heroLead: "I used to focus on networks and Data Center. From the end of 2026 onward, my focus is 100% on AI.",
       aboutTitle: "About me",
-      aboutBody: "I am a pre-sales engineer. I used to focus on networks and Data Center, working with Cisco, Meraki, Arista, and Nutanix. From the end of 2026 onward, my focus is 100% on AI, building agents and automations.",
+      aboutBody: "I am a pre-sales engineer. I used to focus on networks and Data Center, working with Cisco, Meraki, Arista, and Nutanix. From the end of 2026 onward, my focus is 100% on AI.",
       projectsTitle: "Projects",
       projectsNote: "Reserved spaces for you to fill in. No projects were invented.",
       projectTitle: "Project title",
@@ -64,10 +67,13 @@
       certIssuer: "Issuer",
       certLink: "Certification link",
       contactTitle: "Contact",
-      contactNote: "GitHub and LinkedIn only. Replace the reserved addresses with your links.",
+      contactNote: "GitHub, LinkedIn, X, and other links. Replace the reserved addresses with your own.",
       githubLabel: "GitHub",
       linkedinLabel: "LinkedIn",
-      footer: "Caio Elias"
+      xLabel: "X",
+      otherLabel: "Other",
+      otherUrl: "https://example.com/your-link",
+      footer: "Caio EES"
     }
   };
 

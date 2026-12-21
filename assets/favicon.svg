@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Caio Elias">
-  <rect width="64" height="64" rx="14" fill="#0f5c4c"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f7f4ee">CE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Caio EES">
+  <rect width="64" height="64" rx="14" fill="#1d1d1f"/>
+  <text x="32" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#f5f5f7">EES</text>
 </svg>

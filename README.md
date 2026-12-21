@@ -1,4 +1,4 @@
-# Caio Elias
+# Caio EES
 
 Site pessoal publicado pelo GitHub Pages a partir da branch `main`.
 
@@ -21,6 +21,6 @@ Abra [http://localhost:8000](http://localhost:8000).
 
 ## O que preencher
 
-- Links de GitHub e LinkedIn em `index.html`
+- Links de GitHub, LinkedIn, X e outros em `index.html`
 - Cartões de projetos: título, descrição, tecnologias e link
 - Cartões de certificações: nome, emissor e link, se houver
