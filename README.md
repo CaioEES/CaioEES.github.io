@@ -21,6 +21,7 @@ Abra [http://localhost:8000](http://localhost:8000).
 
 ## O que preencher
 
-- Links de GitHub, LinkedIn, X e outros em `index.html`
+- Links de GitHub, LinkedIn e X em `index.html`: troque o endereço visível e o `href`
+- Os dois links “Outro” em `index.html`: troque o nome em `data-pt` e `data-en`, o endereço visível e o `href`. Cada link pode ter o próprio nome e endereço
 - Cartões de projetos: título, descrição, tecnologias e link
 - Cartões de certificações: nome, emissor e link, se houver

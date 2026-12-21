@@ -34,8 +34,6 @@
       githubLabel: "GitHub",
       linkedinLabel: "LinkedIn",
       xLabel: "X",
-      otherLabel: "Outro",
-      otherUrl: "https://exemplo.com/seu-link",
       footer: "Caio EES"
     },
     en: {
@@ -71,8 +69,6 @@
       githubLabel: "GitHub",
       linkedinLabel: "LinkedIn",
       xLabel: "X",
-      otherLabel: "Other",
-      otherUrl: "https://example.com/your-link",
       footer: "Caio EES"
     }
   };
@@ -101,6 +97,13 @@
       var key = node.getAttribute("data-i18n");
       if (strings[key]) {
         node.textContent = strings[key];
+      }
+    });
+
+    document.querySelectorAll("[data-pt][data-en]").forEach(function (node) {
+      var text = lang === "en" ? node.getAttribute("data-en") : node.getAttribute("data-pt");
+      if (text) {
+        node.textContent = text;
       }
     });
 
